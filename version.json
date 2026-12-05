@@ -1,14 +1,14 @@
 {
   "apk_version_code": 2,
-  "apk_version_name": "2.0.0",
-  "apk_size_mb": 62.3,
+  "apk_version_name": "2.1.0",
+  "apk_size_mb": 64.1,
   "apk_download_url": "https://github.com/TruckMatchAdmin/SnakeX-Releases/releases/latest/download/SnakeX-Release.apk",
-  "pck_version": 202,
-  "pck_version_name": "2.0.2",
-  "pck_size_mb": 12.98,
+  "pck_version": 210,
+  "pck_version_name": "2.1.0",
+  "pck_size_mb": 13.0,
   "pck_download_url": "https://github.com/TruckMatchAdmin/SnakeX-Releases/releases/latest/download/snakex_patch.pck",
-  "pck_sha256": "8e115d48e5b3c81a59389c3414b0e34f1c422e6bb255b4ecf337906db48f4415",
+  "pck_sha256": "1dae466ca780ddad29632cd73e02571607b90d67a095e47ccd3fe294711b5619",
   "min_apk_version_code": 2,
-  "release_notes": "Refonte visuelle moderne du Classement Élite (Podium 3D avec aperçu live des serpents, capsules trophées et colonne KILLS).",
-  "updated_at": "2026-11-24T20:44:38Z"
+  "release_notes": "SnakeX v2.1.0 : Vrai joystick flottant invisible, mise à jour automatique dès le démarrage (Boot Splash), vrai mode Battle Royale avec zone toxique, refonte design Paramètres/Galerie/Arène et correctifs.",
+  "updated_at": "2026-12-05T16:49:26Z"
 }
