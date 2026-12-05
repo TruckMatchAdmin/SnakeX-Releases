@@ -1,14 +1,14 @@
 {
   "apk_version_code": 2,
-  "apk_version_name": "2.1.0",
-  "apk_size_mb": 64.1,
+  "apk_version_name": "2.2.0",
+  "apk_size_mb": 64.5,
   "apk_download_url": "https://github.com/TruckMatchAdmin/SnakeX-Releases/releases/latest/download/SnakeX-Release.apk",
-  "pck_version": 210,
-  "pck_version_name": "2.1.0",
-  "pck_size_mb": 13.0,
+  "pck_version": 220,
+  "pck_version_name": "2.2.0",
+  "pck_size_mb": 13.36,
   "pck_download_url": "https://github.com/TruckMatchAdmin/SnakeX-Releases/releases/latest/download/snakex_patch.pck",
-  "pck_sha256": "1dae466ca780ddad29632cd73e02571607b90d67a095e47ccd3fe294711b5619",
+  "pck_sha256": "a981881f6984d37a3a47a129d8c92164021582134b92b1294afb9123b8647b1e",
   "min_apk_version_code": 2,
-  "release_notes": "SnakeX v2.1.0 : Vrai joystick flottant invisible, mise à jour automatique dès le démarrage (Boot Splash), vrai mode Battle Royale avec zone toxique, refonte design Paramètres/Galerie/Arène et correctifs.",
-  "updated_at": "2026-12-05T16:49:26Z"
+  "release_notes": "Refonte AAA integrale v2.2.0 : polices gaming embarquees (Fredoka & Outfit), zero emoji systeme (icones vectorielles HD + switches tactiles), menu 20:9 centre avec halo doux et piedestal 3D, Hangar Skins 2 colonnes sans chevauchement avec serpent S-curve anime, Podium Esport etage, Parametres modernises avec schema joystick/turbo et HUD arene retravaille.",
+  "updated_at": "2026-12-05T17:19:44Z"
 }
